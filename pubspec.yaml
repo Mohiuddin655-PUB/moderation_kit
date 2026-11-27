@@ -1,0 +1,12 @@
+name: moderation_kit
+description: "Text moderation on the phone for any app, with no server and no cost: bad words in many languages (spelling tricks folded), threats, unsafe or adult links, real names kept safe. The word list is the app's own JSON. Pure Dart, no external package."
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: ^3.13.2
+
+resolution: workspace
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
