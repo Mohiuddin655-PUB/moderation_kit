@@ -116,6 +116,10 @@ final Map<String, _NameRule> _NAMES = {
   'randi': const _NameRule(_NameUse.strict, before: _STRICT_BEFORE, after: _STRICT_AFTER, direct: true),
   'magi': const _NameRule(_NameUse.strict, before: _STRICT_BEFORE, after: _STRICT_AFTER, direct: true),
   for (final name in ['dick', 'gypsy', 'tai', 'lund', 'asu', 'bal', 'dhon', 'kutti', 'sala', 'hoe']) name: _CUED,
+  // Real names (Anal, India; Kuk, Korea; Kuma, Japan; Malaya, the Philippines; Rola, Arab; Tomba, Italy; Pula, Croatia; Muji;
+  // Puku, Māori) that are also a bad word somewhere: a name when capitalised, introduced or greeted.
+  for (final name in ['anal', 'kuk', 'kuma', 'malaya', 'rola', 'tomba', 'pula', 'muji', 'puku'])
+    name: const _NameRule(_NameUse.capital, before: _CALLED, direct: true),
 };
 
 /// A word as a person reads it: also cut where its case changes (AminaRahman).

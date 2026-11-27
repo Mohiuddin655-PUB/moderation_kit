@@ -109,7 +109,10 @@ List<_Hit> _lookup(_Index idx, _Tok t) {
   return out;
 }
 
-final RegExp _CJK = RegExp(r'[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]', unicode: true);
+final RegExp _CJK = RegExp(
+  r"[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]",
+  unicode: true,
+);
 
 class _CjkCache {
   _CjkCache(this.version, this.terms, this.first);
