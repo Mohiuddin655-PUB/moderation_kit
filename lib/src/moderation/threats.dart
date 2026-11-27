@@ -45,7 +45,11 @@ final List<_Rule> _THREATS = [
     "es",
     Severity.high,
   ),
-  _T(r"\b(?:vou\s+te\s+(?:matar|estuprar|f[ou]der)|vou\s+matar\s+voc[eê]|morra|se\s+mata|espero\s+que\s+(?:voc[eê]\s+)?morra)\b", "pt", Severity.high),
+  _T(
+    r"\b(?:vou\s+te\s+(?:matar|estuprar|f[ou]der)|vou\s+matar\s+voc[eê]|morra\s+(?:logo|agora|seu|sua|desgra[cç]ad[oa]|vagabund[oa]|filh[oa]\s+da\s+puta)|se\s+mata|espero\s+que\s+(?:voc[eê]\s+)?morra)\b",
+    "pt",
+    Severity.high,
+  ),
   _T(r"\b(?:je\s+vais\s+te\s+(?:tuer|violer|crever|buter)|cr[eè]ve|va\s+te\s+pendre|suicide-toi)\b", "fr", Severity.high),
   _T(r"\b(?:ich\s+(?:bring|werde)\s+dich\s+um|ich\s+(?:t[oö]te|ermorde|vergewaltige)\s+dich|stirb|bring\s+dich\s+um|ich\s+kill\s+dich)\b", "de", Severity.high),
   _T(r"(?:سأقتلك|ساقتلك|اقتلك|انتحر|موت\s+يا)|\b(?:hakatlak|hamoutak|ana\s+hakhodak)\b", "ar", Severity.high),
