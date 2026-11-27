@@ -48,6 +48,10 @@ class Moderated {
   /// Hate, threats, high-severity sexual content or a blocked link: always worth a moderator's attention.
   final bool serious;
 
+  /// Whether any of its flags is one of [chosen]: each app refuses the categories it chooses (Anom's chats: hate and
+  /// threats only), as the words were used in their sentence.
+  bool any(Set<Category> chosen) => flags.any((f) => chosen.contains(f.category));
+
   @override
   String toString() =>
       'Moderated(text: $text, changed: $changed, categories: ${categories.map((c) => c.name).toList()}, '
