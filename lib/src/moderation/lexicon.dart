@@ -4,7 +4,8 @@ part of '../moderation.dart';
 // lexicon.ts
 // =====================================================================================================
 
-enum Category { profanity, insult, hate, threat, sexual }
+/// What a flagged word is; [promotion] is commercial or marketing text (selling, ads, money-making, gambling).
+enum Category { profanity, insult, hate, threat, sexual, promotion }
 
 enum Severity { low, medium, high }
 

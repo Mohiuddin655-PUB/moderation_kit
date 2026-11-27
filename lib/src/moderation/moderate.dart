@@ -26,6 +26,7 @@ class Moderated {
     required this.categories,
     required this.severity,
     required this.language,
+    required this.promotion,
     required this.suspiciousLink,
     required this.blockedLink,
     required this.serious,
@@ -38,6 +39,9 @@ class Moderated {
   final List<Category> categories;
   final Severity? severity;
   final bool language;
+
+  /// Commercial or marketing text: selling, ads, money-making offers, gambling.
+  final bool promotion;
   final bool suspiciousLink;
   final bool blockedLink;
 
@@ -107,7 +111,8 @@ Moderated moderate(String input, {bool typing = false, Map<String, LinkOverride>
     links: links,
     categories: flags.map((f) => f.category).toSet().toList(),
     severity: severity,
-    language: flags.isNotEmpty,
+    language: flags.any((f) => f.category != Category.promotion),
+    promotion: flags.any((f) => f.category == Category.promotion),
     suspiciousLink: links.any((l) => l.verdict == LinkVerdict.suspicious),
     blockedLink: blockedLink,
     serious:
